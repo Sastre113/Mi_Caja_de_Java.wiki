@@ -1,5 +1,3 @@
-# Mi caja de java
-
 ## Propósito 
 Se trata de un repositorio personal para acumular la mayor de cantidad de código de pruebas, teoría , ensayos y error o cualquier locura que se me ocurra programar. Como su nombre indica  estará dedicado al lenguaje de programación Java.
 
