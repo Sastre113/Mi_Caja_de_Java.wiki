@@ -1,1 +1,1 @@
-#### © Miguel Á. Sastre, 2021
+#### Miguel Á. Sastre, 2021
