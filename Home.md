@@ -3,7 +3,7 @@ Se trata de un repositorio personal para acumular la mayor de cantidad de códig
 
 ## Javadoc
 Usaré javadoc para la documentación del código. La API estará alojada en github usando "GitHub Pages".  
-<https://sastre113.github.io/Mi_Caja_de_Java/>
+[Javadoc](https://sastre113.github.io/Mi_Caja_de_Java)
 
 ## IDE y lenguaje
 #### > IDE
@@ -13,6 +13,8 @@ Versión: 2021-03 (4.19.0)
 ![Logo Eclipse](https://www.eclipse.org/downloads/assets/public/images/logo-eclipse.png)
 #### > Versión empleada del JDK
 Java SE 11
+
+
 
 
 
